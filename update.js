@@ -29,7 +29,6 @@ module.exports = {
       message: [
         "uv pip install kaldifst==1.9.0",
         "uv pip install -r requirements.txt --index-strategy unsafe-best-match",
-        "uv pip uninstall sageattention",
         "uv pip install comtypes"
       ]
     }
