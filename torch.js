@@ -27,7 +27,8 @@ module.exports = {
           'uv pip install "triton-windows>=3.2,<3.3"',
           "uv pip install sageattention==1.0.6",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-win_amd64.whl --no-deps",
-          "uv pip install https://github.com/woct0rdho/SpargeAttn/releases/download/v0.1.0-windows.post4/spas_sage_attn-0.1.0+cu130torch2.9.0andhigher.post4-cp39-abi3-win_amd64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install https://github.com/deepbeepmeep/WGPKernels/releases/download/v1.6.0/wgpkernels-1.6.0%2Bcu130-py3-none-win_amd64.whl",
           "uv pip install bitsandbytes==0.49.2 --no-deps"
         ]
@@ -52,7 +53,8 @@ module.exports = {
           "uv pip install https://github.com/nunchaku-ai/nunchaku/releases/download/v1.2.1/nunchaku-1.2.1+cu13.0torch2.10-cp311-cp311-win_amd64.whl",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-win_amd64.whl --no-deps",
           "uv pip install https://github.com/deepbeepmeep/WGPKernels/releases/download/v1.6.0/wgpkernels-1.6.0%2Bcu130-py3-none-win_amd64.whl",
-          "uv pip install https://github.com/woct0rdho/SpargeAttn/releases/download/v0.1.0-windows.post4/spas_sage_attn-0.1.0+cu130torch2.9.0andhigher.post4-cp39-abi3-win_amd64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install bitsandbytes==0.49.2 --no-deps"
         ]
       },
@@ -73,7 +75,8 @@ module.exports = {
           "uv pip install https://github.com/woct0rdho/SageAttention/releases/download/v2.2.0-windows.post4/sageattention-2.2.0+cu130torch2.9.0andhigher.post4-cp39-abi3-win_amd64.whl",
           "uv pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3+cu130torch2.10-cp311-cp311-win_amd64.whl",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-win_amd64.whl --no-deps",
-          "uv pip install https://github.com/woct0rdho/SpargeAttn/releases/download/v0.1.0-windows.post4/spas_sage_attn-0.1.0+cu130torch2.9.0andhigher.post4-cp39-abi3-win_amd64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install https://github.com/deepbeepmeep/WGPKernels/releases/download/v1.6.0/wgpkernels-1.6.0%2Bcu130-py3-none-win_amd64.whl",
           "uv pip install bitsandbytes==0.49.2 --no-deps"
         ]
@@ -128,7 +131,8 @@ module.exports = {
           "uv pip install sageattention==1.0.6",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-linux_x86_64.whl --no-deps",
           "uv pip install https://github.com/deepbeepmeep/WGPKernels/releases/download/v1.6.0/wgpkernels-1.6.0%2Bcu130-py3-none-linux_x86_64.whl",
-          "uv pip install ../wheel/spas_sage_attn-0.1.0-cp311-cp311-linux_x86_64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install numpy==2.1.2",
           "uv pip install bitsandbytes==0.49.2 --no-deps"
         ]
@@ -146,8 +150,9 @@ module.exports = {
         "path": "{{args && args.path ? args.path : '.'}}",
         "message": [
           "uv pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 {{args && args.xformers ? 'xformers==0.0.34' : ''}} --index-url https://download.pytorch.org/whl/cu130 --force-reinstall",
-          "uv pip install ../wheel/spas_sage_attn-0.1.0-cp311-cp311-linux_x86_64.whl",
           "uv pip install ../wheel/sageattention-2.2.0-cp311-cp311-linux_x86_64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install https://github.com/deepbeepmeep/SageGP/releases/download/v1.0.5/sagegp-1.0.5+cu130torch2.10.0andhigher-cp310-abi3-linux_x86_64.whl",
           "uv pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3+cu130torch2.10-cp311-cp311-linux_x86_64.whl",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-linux_x86_64.whl --no-deps",
@@ -171,8 +176,9 @@ module.exports = {
         "path": "{{args && args.path ? args.path : '.'}}",
         "message": [
           "uv pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 {{args && args.xformers ? 'xformers==0.0.34' : ''}} --index-url https://download.pytorch.org/whl/cu130 --force-reinstall",
-          "uv pip install ../wheel/spas_sage_attn-0.1.0-cp311-cp311-linux_x86_64.whl",
           "uv pip install ../wheel/sageattention-2.2.0-cp311-cp311-linux_x86_64.whl",
+          "uv pip uninstall spas-sage-attn",
+          "uv pip install https://github.com/deepbeepmeep/SparseGP/releases/download/v1.2.2/sparsegp-1.2.2-py3-none-any.whl",
           "uv pip install https://github.com/deepbeepmeep/SageGP/releases/download/v1.0.5/sagegp-1.0.5+cu130torch2.10.0andhigher-cp310-abi3-linux_x86_64.whl",
           "uv pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3+cu130torch2.10-cp311-cp311-linux_x86_64.whl",
           "uv pip install https://github.com/deepbeepmeep/kernels/releases/download/gguf-v1.0.34/llamacpp_gguf_cuda-1.0.34%2Btorch210cu130py311-cp311-cp311-linux_x86_64.whl --no-deps",
